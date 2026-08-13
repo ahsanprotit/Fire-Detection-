@@ -1,0 +1,19 @@
+{
+  "model_name": "MobileNetV2 transfer learning",
+  "image_size": [
+    224,
+    224
+  ],
+  "class_names": [
+    "No Fire",
+    "Fire"
+  ],
+  "class_mapping": {
+    "0": "No Fire",
+    "1": "Fire"
+  },
+  "positive_class": "Fire",
+  "output_meaning": "sigmoid probability of Fire",
+  "threshold": 0.5,
+  "preprocessing": "MobileNetV2 preprocess_input is included inside the saved model"
+}

@@ -1,0 +1,314 @@
+{
+  "random_seed": 42,
+  "split_ratio": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "original_image_count": 999,
+  "original_class_counts": {
+    "Fire": 755,
+    "No Fire": 244
+  },
+  "readable_image_count": 999,
+  "unreadable_count": 0,
+  "unreadable_images": [],
+  "exact_duplicate_count": 37,
+  "exact_duplicates_removed": [
+    {
+      "filename": "fire_dataset/fire_images/fire.339.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.29.png",
+      "label": "Fire",
+      "sha256": "e567baf4d85f51f2faaf26ee9a4574742bd2bdac9869f3627ce4cdde8a86164e"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.400.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.19.png",
+      "label": "Fire",
+      "sha256": "49cc5c715a0e36038fff50dd4da044bb8558c21d64143db3366a69f9020f25ca"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.413.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.333.png",
+      "label": "Fire",
+      "sha256": "84b520d0f93526f43052b5ac27fd4335da1d2e6c0ea8f00653a659fa14d8b29a"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.416.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.341.png",
+      "label": "Fire",
+      "sha256": "295e4dc20442fc955d3f7f89752c8d5e1756a503a178d01d779da8959845ff64"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.424.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.29.png",
+      "label": "Fire",
+      "sha256": "e567baf4d85f51f2faaf26ee9a4574742bd2bdac9869f3627ce4cdde8a86164e"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.427.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.402.png",
+      "label": "Fire",
+      "sha256": "14957d988ded22935568e23381db607aaa7a6a7fbef78866914368f70dc9cfbe"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.430.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.334.png",
+      "label": "Fire",
+      "sha256": "47395d9b1b5818768c4782818ed34ebafe93fa16dcf1867068a93d34675fa38e"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.431.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.361.png",
+      "label": "Fire",
+      "sha256": "36c63772763550d759dead583382e082064ca560ffe7addcc356ce054787c924"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.438.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.283.png",
+      "label": "Fire",
+      "sha256": "12625d33f338bd45853814d8d2e3863d814571c053c5af2cc02b837ce32a36af"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.442.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.330.png",
+      "label": "Fire",
+      "sha256": "40b94e34834a1f84656bdfe257142bf22c575cca40344b7d2c5ca7ba085fd533"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.448.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.372.png",
+      "label": "Fire",
+      "sha256": "30d7b3961d3e4372b29419c1f2f01ecde755525843fc2cbc9522fe0e76dcbc32"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.453.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.277.png",
+      "label": "Fire",
+      "sha256": "f404b03727bf418adabc28325ec5eb26af979a2cfef81d6934db1c517b41525d"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.456.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.401.png",
+      "label": "Fire",
+      "sha256": "5d131883c0db13cbef83ee6809d42047af6559c1b8f8f7af45810d482ba42d66"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.457.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.26.png",
+      "label": "Fire",
+      "sha256": "4c508242f9d6da1b8fab32b16c53b194a8b7f9f924d28cddbeb0f91c50647639"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.458.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.345.png",
+      "label": "Fire",
+      "sha256": "c33bbef922c8fe8716ee8aa6a964aeb36425e18302759e8890c1c4f97409f8c7"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.463.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.365.png",
+      "label": "Fire",
+      "sha256": "2abb9ca1d57450eff031e18f74fe0df7853a18f90bdcea1d5d1de8ac547e54ef"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.480.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.337.png",
+      "label": "Fire",
+      "sha256": "e0e6ba9cb025aa0d0742cc1756deba190a2d378adbb4658fd762c36e0ac20d56"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.489.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.14.png",
+      "label": "Fire",
+      "sha256": "99230cf66d1d77872fd5d121fcd8d3255d2824da33b62e661628793e9681d94e"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.578.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.541.png",
+      "label": "Fire",
+      "sha256": "7fb3b19b327950357302005516692189b20bd6cd5303dab0a0dfad595b6cd325"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.580.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.451.png",
+      "label": "Fire",
+      "sha256": "6fba39321ce4f82ce7219e0b0560cfb227541370ad54ab2ae4f10c40f2d109f1"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.582.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.352.png",
+      "label": "Fire",
+      "sha256": "4a0182d728b0fb45c9ed3d63f4bd81654964049f87ff9ebf397944ca31876de3"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.587.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.4.png",
+      "label": "Fire",
+      "sha256": "b355eb2d0185c6549b13959748b184b2086583e71c5ee00dd160a5419afd4891"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.603.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.268.png",
+      "label": "Fire",
+      "sha256": "7ae46d8aed3b5457f3ed362723a1d2538639e215f21dba2cc2bf9e9c12c07177"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.609.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.261.png",
+      "label": "Fire",
+      "sha256": "24719babedc4049d3e28c76ad817b7cf81e5ad06aef65498dabe32046a7e4846"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.627.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.405.png",
+      "label": "Fire",
+      "sha256": "41a5504f2195ec0241c07674233093f5f590c68ccf84f25ab2791d0867b06cf9"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.632.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.385.png",
+      "label": "Fire",
+      "sha256": "4f47893c28020379fc383a7b2a8abd6ea2eea677ed0647bcc4bc3af411c35815"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.645.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.46.png",
+      "label": "Fire",
+      "sha256": "6a6c197b375dee7a66703429f3135b6016aa23122ab0448a34d2c2f1ed94bb8f"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.655.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.399.png",
+      "label": "Fire",
+      "sha256": "81f70a86b0cfddcb6c5357abc38bbedabcd97dbd3bf7353e8affe26135f40e4b"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.669.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.3.png",
+      "label": "Fire",
+      "sha256": "e992394656b28a400411f9c6ee16028ae3c672cdafcca0c0467f06b80d157052"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.67.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.496.png",
+      "label": "Fire",
+      "sha256": "c47459996c9c3d2c14bd23b8ef65fa9e0fa7598bf8038ee76bf6abc6f6a63544"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.686.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.12.png",
+      "label": "Fire",
+      "sha256": "2784534e9d35475570c0dc07f60a5c4ad8e2e8ae2ba8418bf6c639cfd616cfd7"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.695.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.141.png",
+      "label": "Fire",
+      "sha256": "97259eb854a13be19cdf35ec915aa58f896f9c4bc2cf187000f54e115afedf97"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.719.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.381.png",
+      "label": "Fire",
+      "sha256": "cad7c4108f12c89d63a2c43c4b073f88fac265197bcbcd36de1bff8b1c46c255"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.749.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.534.png",
+      "label": "Fire",
+      "sha256": "39f8bc2f0df3ab80265ca2f6e5148ff6d319e97fab8c823b90a5d97f1246d3a7"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.755.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.347.png",
+      "label": "Fire",
+      "sha256": "2fc513bbe6746d24b0f6a7c46a65fb133954b04754b815405a87488b27a69e0a"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.87.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.541.png",
+      "label": "Fire",
+      "sha256": "7fb3b19b327950357302005516692189b20bd6cd5303dab0a0dfad595b6cd325"
+    },
+    {
+      "filename": "fire_dataset/fire_images/fire.94.png",
+      "duplicate_of": "fire_dataset/fire_images/fire.711.png",
+      "label": "Fire",
+      "sha256": "8a616b34cd3fc14a8838d466455402b118b5a5a30ecd7aeab2cf1ce087257d7a"
+    }
+  ],
+  "unique_image_count": 962,
+  "unique_class_counts": {
+    "Fire": 718,
+    "No Fire": 244
+  },
+  "split_counts": {
+    "train": {
+      "Fire": 503,
+      "No Fire": 171
+    },
+    "validation": {
+      "Fire": 108,
+      "No Fire": 37
+    },
+    "test": {
+      "Fire": 107,
+      "No Fire": 36
+    }
+  },
+  "formats": {
+    "JPEG": 986,
+    "PNG": 11,
+    "MPO": 1,
+    "GIF": 1
+  },
+  "colour_modes": {
+    "RGB": 990,
+    "RGBA": 6,
+    "P": 3
+  },
+  "unique_dimension_count": 604,
+  "most_common_dimensions": [
+    [
+      "1280x720",
+      26
+    ],
+    [
+      "600x338",
+      18
+    ],
+    [
+      "600x400",
+      17
+    ],
+    [
+      "1200x800",
+      14
+    ],
+    [
+      "720x405",
+      14
+    ],
+    [
+      "1100x619",
+      14
+    ],
+    [
+      "640x360",
+      12
+    ],
+    [
+      "1920x1080",
+      10
+    ],
+    [
+      "800x533",
+      9
+    ],
+    [
+      "780x439",
+      7
+    ]
+  ]
+}

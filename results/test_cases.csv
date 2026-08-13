@@ -1,0 +1,11 @@
+image_filename,image_path,actual_class,predicted_class,confidence,correct
+non_fire.104.png,dataset/test/No Fire/non_fire.104.png,No Fire,No Fire,0.8269097208976746,True
+non_fire.116.png,dataset/test/No Fire/non_fire.116.png,No Fire,No Fire,0.9914866089820862,True
+non_fire.122.png,dataset/test/No Fire/non_fire.122.png,No Fire,No Fire,0.8958292603492737,True
+non_fire.123.png,dataset/test/No Fire/non_fire.123.png,No Fire,No Fire,0.9931448698043823,True
+non_fire.125.png,dataset/test/No Fire/non_fire.125.png,No Fire,No Fire,0.9924445748329163,True
+fire.104.png,dataset/test/Fire/fire.104.png,Fire,Fire,0.9976314902305603,True
+fire.121.png,dataset/test/Fire/fire.121.png,Fire,Fire,0.9998594522476196,True
+fire.123.png,dataset/test/Fire/fire.123.png,Fire,Fire,0.9917833209037781,True
+fire.126.png,dataset/test/Fire/fire.126.png,Fire,Fire,0.996332049369812,True
+fire.128.png,dataset/test/Fire/fire.128.png,Fire,Fire,0.7030346989631653,True

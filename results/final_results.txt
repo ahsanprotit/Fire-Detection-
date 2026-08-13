@@ -1,0 +1,15 @@
+Project: Fire Detection Using Deep Learning Image Classification
+
+Model: MobileNetV2 Transfer Learning (frozen feature extractor)
+Test Accuracy: 0.9790
+Precision (Fire): 0.9906
+Recall (Fire): 0.9813
+F1-score (Fire): 0.9859
+Macro F1-score: 0.9724
+
+Training Images: 674
+Validation Images: 145
+Test Images: 143
+Epochs Trained: 12
+Class Mapping: No Fire = 0, Fire = 1
+Decision Threshold: 0.5
